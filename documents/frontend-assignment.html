@@ -13,122 +13,96 @@ date: 2026-12-23
 :root{
   color-scheme:light;
   --navy:#1B365D; --orange:#FF9E1B;
-  --c-bg:#ffffff; --c-surface:#f6f7f9; --c-text:#1a1d23; --c-muted:#5b6471;
-  --c-border:#e3e6ea; --c-border-strong:#c3c9d2;
+  --c-bg:#ffffff; --c-surface:#f6f7f9; --c-text:#1a1d23; --c-muted:#5b6471; --c-border:#e3e6ea;
 }
 @media (prefers-color-scheme:dark){
-  :root{
-    color-scheme:dark;
-    --c-bg:#13161b; --c-surface:#1b1f26; --c-text:#e8eaed; --c-muted:#a2abb8;
-    --c-border:#2a2f38; --c-border-strong:#3c434e; --navy:#7fa6dd;
-  }
+  :root{color-scheme:dark;--c-bg:#13161b;--c-surface:#1b1f26;--c-text:#e8eaed;--c-muted:#a2abb8;--c-border:#2a2f38;--navy:#7fa6dd}
 }
-[data-theme="dark"]{
-  color-scheme:dark;
-  --c-bg:#13161b; --c-surface:#1b1f26; --c-text:#e8eaed; --c-muted:#a2abb8;
-  --c-border:#2a2f38; --c-border-strong:#3c434e; --navy:#7fa6dd;
-}
-*{box-sizing:border-box;scrollbar-width:thin;scrollbar-color:var(--c-border-strong) transparent}
+*{box-sizing:border-box;scrollbar-width:thin;scrollbar-color:var(--c-border) transparent}
 ::-webkit-scrollbar{width:10px;height:10px}
-::-webkit-scrollbar-track{background:transparent}
-::-webkit-scrollbar-thumb{background:var(--c-border-strong);border:3px solid transparent;background-clip:content-box;border-radius:99px}
-
-/* Neutralise ShareHub's Bootstrap wrapper */
+::-webkit-scrollbar-thumb{background:var(--c-border);border:3px solid transparent;background-clip:content-box;border-radius:99px}
 html,body{background:var(--c-bg)!important}
 #content,#content>.container,#content>.container>div{
   max-width:none!important;width:100%!important;margin:0!important;padding:0!important;
   background:var(--c-bg)!important;border:0!important;border-radius:0!important;box-shadow:none!important;
 }
-
 body{
   margin:0;background:var(--c-bg);color:var(--c-text);
-  font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;
+  font:15px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;
   -webkit-font-smoothing:antialiased;
 }
-.wrap{max-width:720px;margin:0 auto;padding:48px 24px 96px}
-header{border-bottom:3px solid var(--orange);padding-bottom:20px;margin-bottom:40px}
-.eyebrow{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--c-muted);margin:0 0 6px}
-h1{font-size:30px;line-height:1.3;margin:0;color:var(--navy);font-weight:700}
-h2{font-size:19px;margin:44px 0 14px;color:var(--c-text);font-weight:700;display:flex;align-items:center;gap:10px}
-h2 .n{
-  flex:0 0 28px;height:28px;border-radius:50%;background:var(--orange);color:#1a1d23;
-  font-size:14px;font-weight:700;display:grid;place-items:center;
-}
-p{margin:0 0 14px}
-ul{margin:0 0 14px;padding-left:22px}
-li{margin:0 0 7px}
+.slide{max-width:980px;margin:0 auto;padding:40px 28px 48px}
+header{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;
+  border-bottom:3px solid var(--orange);padding-bottom:12px;margin-bottom:22px}
+h1{font-size:25px;margin:0;color:var(--navy);font-weight:700;letter-spacing:-.01em}
+header .sub{font-size:14px;color:var(--c-muted)}
+.lead{margin:0 0 22px;font-size:15px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:700px){.grid{grid-template-columns:1fr}}
+.box{background:var(--c-surface);border:1px solid var(--c-border);border-radius:10px;padding:16px 18px}
+.box h2{margin:0 0 8px;font-size:15px;font-weight:700;display:flex;align-items:center;gap:9px}
+.box h2 .n{flex:0 0 22px;height:22px;border-radius:50%;background:var(--orange);color:#1a1d23;
+  font-size:12px;font-weight:700;display:grid;place-items:center}
+.box p{margin:0;font-size:14px;color:var(--c-text)}
+.box ul{margin:0;padding-left:19px;font-size:14px}
+.box li{margin:0 0 3px}
+.full{grid-column:1/-1}
+dl{display:grid;grid-template-columns:auto 1fr;gap:5px 16px;margin:0;font-size:14px}
+dt{color:var(--c-muted);white-space:nowrap}
+dd{margin:0}
 a{color:var(--navy);text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
 a:hover{color:var(--orange)}
-.card{
-  background:var(--c-surface);border:1px solid var(--c-border);border-radius:10px;
-  padding:18px 20px;margin:0 0 16px;
-}
-.card h3{margin:0 0 8px;font-size:15px;font-weight:700}
-code{
-  background:var(--c-surface);border:1px solid var(--c-border);border-radius:5px;
-  padding:1px 6px;font-size:14px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
-}
-.meta{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;margin:0;font-size:15px}
-.meta dt{color:var(--c-muted)}
-.meta dd{margin:0}
-.note{
-  border-left:3px solid var(--orange);background:var(--c-surface);
-  padding:12px 16px;margin:16px 0;font-size:15px;color:var(--c-muted);border-radius:0 8px 8px 0;
-}
-.warn{color:var(--c-muted);font-size:14px;margin-top:10px}
-hr{border:0;border-top:1px solid var(--c-border);margin:40px 0}
-footer{color:var(--c-muted);font-size:14px}
+.cta{display:inline-block;background:var(--navy);color:#fff!important;text-decoration:none;
+  padding:7px 15px;border-radius:7px;font-size:14px;font-weight:600}
+.cta:hover{background:var(--orange);color:#1a1d23!important}
+code{background:var(--c-bg);border:1px solid var(--c-border);border-radius:5px;padding:1px 6px;
+  font-size:13px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.fine{margin:18px 0 0;font-size:13px;color:var(--c-muted);line-height:1.7}
 </style>
 </head>
 <body>
-<div class="wrap">
+<div class="slide">
 
 <header>
-  <p class="eyebrow">Master Concept · Frontend</p>
   <h1>前端工程師 — 實作作業</h1>
+  <span class="sub">建議 2–3 小時 · 截止 ＿＿＿＿</span>
 </header>
-<p>這份作業想看的是<strong>你的判斷和溝通方式</strong>，不是把設計稿 100% 還原。</p>
 
-<div class="card">
-  <h3>設計稿</h3>
-  <p style="margin:0"><a href="https://www.figma.com/design/7LST7MLsEL7XTjEaAS70kY/Untitled?node-id=0-1" target="_blank" rel="noopener">在 Figma 開啟設計稿 →</a></p>
+<p class="lead">想看的是<strong>你的判斷和溝通方式</strong>，不是把設計稿 100% 還原。</p>
+
+<div class="grid">
+
+  <div class="box">
+    <h2><span class="n">1</span>把這個頁面做出來</h2>
+    <p>不用照抄。版面、間距、字級、互動、RWD，覺得哪裡可以更好就直接改。</p>
+    <p style="margin-top:12px"><a class="cta" href="https://www.figma.com/design/7LST7MLsEL7XTjEaAS70kY/Untitled?node-id=0-1" target="_blank" rel="noopener">開啟 Figma 設計稿 →</a></p>
+  </div>
+
+  <div class="box">
+    <h2><span class="n">2</span>回覆時說明幾點</h2>
+    <ul>
+      <li>你改了什麼、為什麼</li>
+      <li>哪些地方你會想先問設計師</li>
+    </ul>
+    <p style="margin-top:8px;color:var(--c-muted)">條列就好，不用寫在頁面上。</p>
+  </div>
+
+  <div class="box full">
+    <h2>在哪裡做</h2>
+    <dl>
+      <dt>網址</dt><dd><a href="https://wp.mcai.dev/wp-admin" target="_blank" rel="noopener">wp.mcai.dev/wp-admin</a>　帳號 <code>test</code>（密碼另外提供）</dd>
+      <dt>頁面標題</dt><dd>請加上自己的名字，例如「前端作業 Karin」</dd>
+      <dt>工具</dt><dd>Elementor 或自己寫 HTML 都可以</dd>
+      <dt>完成後</dt><dd>發佈，並把頁面連結回覆給我們</dd>
+    </dl>
+  </div>
+
 </div>
 
-<h2><span class="n">1</span>把這個頁面做出來</h2>
-<p>不用照抄。覺得哪裡可以更好 —— 版面、間距、字級、互動、RWD —— 就直接改。</p>
-
-<h2><span class="n">2</span>寫幾點說明</h2>
-<ul>
-  <li>你改了什麼、為什麼</li>
-  <li>有哪些地方你會想先問設計師</li>
-</ul>
-<p>條列就好，不用寫長篇。回覆時一起說明，不用寫在頁面上。</p>
-
-<hr>
-
-<h2>在哪裡做</h2>
-<div class="card">
-  <dl class="meta">
-    <dt>網址</dt><dd><a href="https://wp.mcai.dev/wp-admin" target="_blank" rel="noopener">wp.mcai.dev/wp-admin</a></dd>
-    <dt>帳號</dt><dd><code>test</code>（密碼另外提供）</dd>
-    <dt>頁面標題</dt><dd>請加上自己的名字，例如「前端作業 Karin」</dd>
-    <dt>工具</dt><dd>Elementor 或自己寫 HTML 都可以</dd>
-    <dt>完成後</dt><dd>發佈後把頁面連結回覆給我們，並附上第 2 項說明</dd>
-  </dl>
-  <p class="warn">⚠️ 請勿更換佈景主題、啟用或停用外掛、修改網站設定，或更動他人的頁面。</p>
-</div>
-
-<hr>
-
-<h2>時間</h2>
-<p>建議 2–3 小時內完成。截止時間：＿＿＿＿＿＿</p>
-
-<div class="note">
-  可以使用 AI 工具，請在說明中提到用在哪些部分。
-</div>
-
-<hr>
-<footer>Master Concept · 有任何問題隨時提出</footer>
+<p class="fine">
+  可以使用 AI 工具，請一併說明用在哪些部分。<br>
+  測試站請勿更換佈景主題、啟用或停用外掛、修改網站設定，或更動他人的頁面。
+</p>
 
 </div>
 </body>

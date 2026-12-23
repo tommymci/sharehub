@@ -106,4 +106,4 @@ You don't need to name tools: Claude picks them. This list shows what's possible
 - Create new templates from scratch, or manage users
 - Delete pages or posts permanently
 
-For any of these, ask **Tommy**.
+**Connector link:** [https://mcp.mcai.dev/wp](https://mcp.mcai.dev/wp)

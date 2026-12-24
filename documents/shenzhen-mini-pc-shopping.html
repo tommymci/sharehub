@@ -1,6 +1,6 @@
 ---
-title: ""
-date: 2026-12-24
+title: "深圳購物清單"
+date: 2026-12-25
 ---
 
 <!DOCTYPE html>
@@ -20,6 +20,12 @@ date: 2026-12-24
       --accent:#ff5a5f; --ok:#4ac26b; --warn:#d4a72c; --chip:#22262e; }
   }
   *{box-sizing:border-box}
+  /* ShareHub wraps pages in a white Bootstrap box: repaint it so dark mode stays readable */
+  html,body,#content,.container,.bg-white{background:var(--bg)!important;color:var(--ink)!important}
+  .bg-white{box-shadow:none!important;padding:0!important}
+  main h1,main h2,main b,main li,main p,main label{color:inherit}
+  main h1,main h2{color:var(--ink)!important}
+  main .sub,main .small{color:var(--muted)!important}
   body{margin:0;background:var(--bg);color:var(--ink);
     font:16px/1.55 -apple-system,BlinkMacSystemFont,"PingFang HK","PingFang TC","Noto Sans TC",sans-serif;
     padding:env(safe-area-inset-top) 0 calc(24px + env(safe-area-inset-bottom));}

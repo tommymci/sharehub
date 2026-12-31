@@ -1,0 +1,126 @@
+---
+title: "WPML 語言設定 — 新增 SG / MY"
+date: 2026-12-31
+---
+
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WPML 語言設定 — 新增 SG / MY</title>
+<style>
+:root{color-scheme:light;--navy:#1B365D;--orange:#FF9E1B;
+  --c-bg:#fff;--c-surface:#f6f7f9;--c-text:#1a1d23;--c-muted:#5b6471;--c-border:#e3e6ea;--c-warn:#b3541e}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--c-bg:#13161b;--c-surface:#1b1f26;
+  --c-text:#e8eaed;--c-muted:#a2abb8;--c-border:#2a2f38;--navy:#7fa6dd;--c-warn:#ffb470}}
+*{box-sizing:border-box;scrollbar-width:thin;scrollbar-color:var(--c-border) transparent}
+::-webkit-scrollbar{width:10px;height:10px}
+::-webkit-scrollbar-thumb{background:var(--c-border);border:3px solid transparent;background-clip:content-box;border-radius:99px}
+html,body{background:var(--c-bg)!important}
+#content,#content>.container,#content>.container>div{max-width:none!important;width:100%!important;
+  margin:0!important;padding:0!important;background:var(--c-bg)!important;border:0!important;
+  border-radius:0!important;box-shadow:none!important}
+body{margin:0;background:var(--c-bg);color:var(--c-text);
+  font:15px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;
+  -webkit-font-smoothing:antialiased}
+.wrap{max-width:860px;margin:0 auto;padding:40px 26px 70px}
+header{border-bottom:3px solid var(--orange);padding-bottom:12px;margin-bottom:18px}
+h1{font-size:25px;margin:0 0 4px;color:var(--navy);font-weight:700}
+header .sub{font-size:14px;color:var(--c-muted)}
+h2{font-size:17px;margin:32px 0 10px;font-weight:700;display:flex;align-items:center;gap:10px}
+h2 .n{flex:0 0 25px;height:25px;border-radius:50%;background:var(--orange);color:#1a1d23;
+  font-size:13px;font-weight:700;display:grid;place-items:center}
+p{margin:0 0 12px}
+table{border-collapse:collapse;width:100%;margin:10px 0 6px;font-size:14px}
+th,td{border:1px solid var(--c-border);padding:7px 10px;text-align:left}
+th{background:var(--c-surface);font-weight:700;white-space:nowrap}
+td code{white-space:nowrap}
+code{background:var(--c-surface);border:1px solid var(--c-border);border-radius:5px;padding:1px 6px;
+  font-size:13px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+a{color:var(--navy);text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+a:hover{color:var(--orange)}
+.cta{display:inline-block;background:var(--navy);color:#fff!important;text-decoration:none;
+  padding:7px 15px;border-radius:7px;font-size:14px;font-weight:600}
+.cta:hover{background:var(--orange);color:#1a1d23!important}
+.warn{border-left:3px solid var(--c-warn);background:var(--c-surface);padding:12px 16px;
+  margin:14px 0;border-radius:0 8px 8px 0;font-size:14px}
+.warn b{color:var(--c-warn)}
+.order{background:var(--c-surface);border:1px solid var(--c-border);border-radius:9px;
+  padding:14px 18px;margin:10px 0;font-size:14px;line-height:2}
+.order span{color:var(--c-muted);font-size:13px}
+.done{border:1px solid var(--c-border);background:var(--c-surface);border-radius:9px;
+  padding:14px 18px;margin:28px 0 0;font-size:14px}
+ul{margin:0 0 12px;padding-left:20px}li{margin:0 0 4px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>WPML 語言設定 — 新增新加坡 / 馬來西亞</h1>
+  <span class="sub">masterconcept.ai · 全部在同一個後台畫面，約 5 分鐘</span>
+</header>
+
+<p>目標：修正简体中文的國家、新增 SG / MY 的英文與中文、重新排序。<br>
+做完之後的內容部分（四個新語言的首頁、翻譯關聯、hreflang 驗證）由我接手。</p>
+
+<p><a class="cta" href="https://masterconcept.ai/wp-admin/admin.php?page=sitepress-multilingual-cms%2Fmenu%2Flanguages.php" target="_blank" rel="noopener">開啟 WPML → 語言設定 →</a></p>
+<p style="font-size:13px;color:var(--c-muted)">進去後捲到最下方，點「<b>編輯語言</b> / Edit Languages」。</p>
+
+<h2><span class="n">1</span>修正 简体中文</h2>
+<p>找到 <code>zh-cn</code> 那一列，改兩個欄位：</p>
+<table>
+  <tr><th>欄位</th><th>改成</th></tr>
+  <tr><td>國旗 / Flag</td><td>China（中國國旗）</td></tr>
+  <tr><td>中文顯示名稱</td><td>简体中文（中国）</td></tr>
+  <tr><td>English name</td><td>Chinese (China)</td></tr>
+</table>
+<p style="font-size:13px;color:var(--c-muted)">其餘欄位（代碼 <code>zh-cn</code>、預設語系 <code>zh_CN</code>、tag <code>zh-CN</code>）不要動。</p>
+
+<h2><span class="n">2</span>新增四個語言</h2>
+<p>按「新增語言 / Add Language」四次，照這張表填：</p>
+<table>
+  <tr><th>代碼</th><th>English name</th><th>中文顯示名稱</th><th>預設語系</th><th>hreflang tag</th><th>國旗</th></tr>
+  <tr><td><code>en-sg</code></td><td>English (Singapore)</td><td>英文（新加坡）</td><td><code>en_US</code></td><td><code>en-SG</code></td><td>Singapore</td></tr>
+  <tr><td><code>zh-sg</code></td><td>Chinese (Singapore)</td><td>简体中文（新加坡）</td><td><code>zh_CN</code></td><td><code>zh-SG</code></td><td>Singapore</td></tr>
+  <tr><td><code>en-my</code></td><td>English (Malaysia)</td><td>英文（马来西亚）</td><td><code>en_US</code></td><td><code>en-MY</code></td><td>Malaysia</td></tr>
+  <tr><td><code>zh-my</code></td><td>Chinese (Malaysia)</td><td>简体中文（马来西亚）</td><td><code>zh_CN</code></td><td><code>zh-MY</code></td><td>Malaysia</td></tr>
+</table>
+
+<div class="warn">
+  <b>⚠️ 預設語系不要填 <code>en_SG</code> / <code>zh_SG</code> / <code>en_MY</code> / <code>zh_MY</code>。</b><br>
+  這四個語系檔 WordPress 官方根本不存在（已查證 WordPress.org 語系清單）。填下去載不到語言檔，
+  後台與外掛字串會整批掉回英文。<br>
+  <b>預設語系</b>（載哪個語言檔）和 <b>hreflang tag</b>（告訴 Google 這是哪個市場）本來就是兩個獨立欄位 ——
+  語系填 <code>en_US</code> / <code>zh_CN</code>，tag 才填 <code>en-SG</code> / <code>zh-SG</code>。
+</div>
+
+<h2><span class="n">3</span>重新排序</h2>
+<p>在語言設定頁用拖曳調整成下面的順序 —— 同一個市場的英文和中文排在一起，比「全部英文再全部中文」好找：</p>
+<div class="order">
+1. English <span>— 預設 / 全球</span><br>
+2. 繁體中文（香港）<br>
+3. 繁體中文（台灣）<br>
+4. 简体中文（中国）<br>
+5. English (Singapore)<br>
+6. 简体中文（新加坡）<br>
+7. English (Malaysia)<br>
+8. 简体中文（马来西亚）<br>
+9. English (Australia)
+</div>
+
+<div class="done">
+  <b>做完之後</b><br>
+  跟我說一聲，我接著處理：
+  <ul style="margin-top:6px">
+    <li>四個新語言的首頁，並接上翻譯關聯</li>
+    <li>驗證 hreflang 全部正確輸出</li>
+    <li>選單與頁尾的語言對應</li>
+    <li>現有 <code>/elevenagents-singapore/</code>、<code>/zh-cn/elevenagents-malaysia/</code> 這類頁面要不要搬到新語言底下（搬的話一併設 301）</li>
+  </ul>
+</div>
+
+</div>
+</body>
+</html>
